@@ -27,6 +27,12 @@ wget -O - "https://raw.githubusercontent.com/RetroFlag/retroflag-picase/master/i
 
 ### For RecalBox
 
+* Make sure internet connected.
+* Make sure keyboard connected.
+* Press F4 first. And then press ALT-F2 enter terminal.
+* User: root Password: recalboxroot
+* In the terminal, type the one-line command below(Case sensitive):
+
 ```
 wget -O - "https://raw.githubusercontent.com/RetroFlag/retroflag-picase/master/recalbox_install.sh" | bash
 ```
