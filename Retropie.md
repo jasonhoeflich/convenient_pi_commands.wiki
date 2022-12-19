@@ -22,13 +22,25 @@ sudo ./retropie_setup.sh
 ### For RetroPie
 
 ```
-wget -O - "https://raw.githubusercontent.com/RetroFlag/retroflag-picase/master/install_gpi.sh" | sudo bash
+wget -O - "https://raw.githubusercontent.com/RetroFlag/retroflag-picase/master/install.sh" | sudo bash
 ```
 
 ### For RecalBox
 
 ```
-wget -O - "https://raw.githubusercontent.com/RetroFlag/retroflag-picase/master/recalbox_install_gpi.sh" | bash
+wget -O - "https://raw.githubusercontent.com/RetroFlag/retroflag-picase/master/recalbox_install.sh" | bash
+```
+
+### For Batocera
+
+* Make sure internet connected.
+* Make sure keyboard connected.
+* Enter terminal. How to enter terminal: https://wiki.batocera.org/access_the_batocera_via_ssh
+* User: root Password: linux
+* In the terminal, type the one-line command below(Case sensitive):
+
+```
+wget -O - "https://raw.githubusercontent.com/RetroFlag/retroflag-picase/master/batocera_install.sh" | bash
 ```
 
 
