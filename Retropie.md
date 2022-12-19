@@ -17,7 +17,7 @@ chmod +x retropie_setup.sh
 sudo ./retropie_setup.sh
 ```
 
-## RetroFlag Sade Shutdown Script
+## RetroFlag Safe Shutdown Script
 
 ### For RetroPie
 
