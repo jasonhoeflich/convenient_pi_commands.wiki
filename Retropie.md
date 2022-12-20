@@ -49,6 +49,14 @@ wget -O - "https://raw.githubusercontent.com/RetroFlag/retroflag-picase/master/r
 wget -O - "https://raw.githubusercontent.com/RetroFlag/retroflag-picase/master/batocera_install.sh" | bash
 ```
 
+## Cyberghost’s Safe Shutdown Script (Alternative for Retroflag)
+
+```
+wget -O - "https://raw.githubusercontent.com/crcerror/retroflag-picase/master/install.sh" | sudo bash
+```
+
+
+
 
 
 
