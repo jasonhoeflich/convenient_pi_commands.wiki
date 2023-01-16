@@ -18,3 +18,9 @@ wget -qO- https://raw.githubusercontent.com/Botspot/pi-apps/master/install | bas
 ```
 sudo apt install chromium-browser:armhf libwidevinecdm0
 ```
+
+## Return to the 64 Bit Version
+
+```
+sudo apt install chromium-browser:arm64 libwidevinecdm0-
+```
